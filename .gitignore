@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Rust/WASM build artifacts
+quant-engine/target/
+quant-engine/pkg/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug/test files
+debug_test.js
+test_calculation.js
+
+# Internal docs (not for GitHub)
+memory.md
+structure.md
+real.txt
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build output
+*.tsbuildinfo
+frontend/tsconfig.tsbuildinfo
+
+# Qoder cache
+.qoder/
