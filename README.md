@@ -282,7 +282,9 @@ Until $|Net\_Yield(mid)| < \epsilon$ (tolerance = $0.01$ USD)
 
 381-point simulation from -80% to +300% price change:
 
-$$Price\_Ratio = 1 + \frac{Price\_Change\_\%}{100}$$
+$$Price\_Ratio = 1 + \frac{Price\_Change}{100}$$
+
+Where $Price\_Change$ is the percentage change (e.g., -80 to +300).
 
 For each point $i \in [-80, -79, ..., 0, ..., 299, 300]$:
 - Calculate IL at price ratio
